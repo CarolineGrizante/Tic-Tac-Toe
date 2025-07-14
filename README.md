@@ -25,7 +25,7 @@
 <p align="center">
   <img src="Images/Jogo1.gif" alt="Jogabilidade" width="800"/>
   
-  <img src="Images/Jog2.gif" alt="Vitória" width="800"/>
+  <img src="Images/Jogo2.gif" alt="Vitória" width="800"/>
   
   <img src="Images/Jogo3.gif" alt="Empate" width="800"/>
 </p>
