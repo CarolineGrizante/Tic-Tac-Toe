@@ -9,7 +9,7 @@
 - Jogabilidade para dois jogadores (local)
 - Animações e imagens ilustrativas
 - Feedback visual com imagens e GIFs animados
-- Reinício automático ao fim da partida
+
 ---
 ## 🌟 Prints do Jogo
 
