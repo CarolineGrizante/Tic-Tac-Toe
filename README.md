@@ -1,9 +1,9 @@
-<h1 align="center">🪐 Jogo da Velha - Tema Espaço</h1>
+<h1 align="center">Jogo da Velha - Tema Espaço</h1>
 <h4> <p align="center">Este é um jogo da velha desenvolvido em C# utilizando WPF, com um visual temático espacial para tornar a experiência mais divertida e imersiva!</p> </h4>
 
 
 ---
-## 🚀 Funcionalidades
+## Funcionalidades
 
 - Interface gráfica com tema espacial
 - Jogabilidade para dois jogadores (local)
@@ -11,7 +11,7 @@
 - Feedback visual com imagens e GIFs animados
 
 ---
-## 🌟 Prints do Jogo
+## Prints do Jogo
 
 <p align="center">
   <img src="Images/Img1.png" alt="Tela inicial do jogo" width="800"/>
@@ -40,7 +40,7 @@
 - **Imagens:** PNG e GIF
   
 ---
-## 🛰️ Como rodar o jogo
+## Como rodar o jogo
 
 1. Clone o repositório:
    ```bash
